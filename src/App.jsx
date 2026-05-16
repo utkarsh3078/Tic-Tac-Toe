@@ -81,7 +81,6 @@ function App() {
 
           <header className="ttt-header">
             <div>
-              <p className="eyebrow">Liquid arena</p>
               <h1 className="title">Tic Tac Toe</h1>
             </div>
 
@@ -92,7 +91,7 @@ function App() {
                 onClick={() => setDark((d) => !d)}
                 title="Toggle dark mode"
               >
-                <span aria-hidden="true">{dark ? "Moon" : "Sun"}</span>
+                <span aria-hidden="true">{dark ? "Light" : "Dark"}</span>
               </button>
               <button className="reset" onClick={resetGame} title="Reset game">
                 <span aria-hidden="true">Reset</span>
